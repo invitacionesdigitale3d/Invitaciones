@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitaciones Digitales Perú</title>
+  <meta name="description" content="Invitaciones digitales personalizadas para celebrar tus momentos especiales / Personalized digital invitations for your special moments">
+  <meta name="theme-color" content="#261447">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="pagina">
+    <a class="saltar" href="#catalogo" data-i18n="saltar">Ir al catálogo</a>
+
+    <header class="cabecera">
+      <div class="contenedor cabecera-barra">
+        <div class="idiomas" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">Español</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+      <div class="contenedor cabecera-texto">
+        <h1 data-i18n="marca">Invitaciones Digitales Perú</h1>
+        <p class="frase" data-i18n="frase">Invitaciones digitales personalizadas para celebrar tus momentos especiales</p>
+        <a id="wa-principal" class="btn-wa" href="#" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 21.5V18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+          <span data-i18n="whatsapp">Consultar por WhatsApp</span>
+        </a>
+      </div>
+      <div class="manta" aria-hidden="true"></div>
+    </header>
+
+    <main id="catalogo" class="contenedor">
+      <section class="herramientas" aria-label="Buscador y categorías">
+        <label for="buscador" class="sr-only" data-i18n="buscarEtiqueta">Buscar invitaciones</label>
+        <input id="buscador" type="search" autocomplete="off" enterkeyhint="search" data-i18n-placeholder="buscarPlaceholder" placeholder="Buscar por nombre o temática…">
+        <div id="categorias" class="chips" role="group" data-i18n-aria="categoriasEtiqueta" aria-label="Categorías"></div>
+      </section>
+
+      <p id="contador" class="contador" aria-live="polite"></p>
+      <div id="lista" class="rejilla"></div>
+      <div id="mensaje" class="mensaje" hidden></div>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <p id="pie-texto"></p>
+      </div>
+    </footer>
+  </div>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+
+  <div id="reproductor" class="reproductor" role="dialog" aria-modal="true" aria-labelledby="rep-titulo" hidden>
+    <div class="rep-barra">
+      <button id="rep-volver" type="button" class="btn-claro"><span aria-hidden="true">←</span> <span data-i18n="volver">Volver al catálogo</span></button>
+    </div>
+    <h2 id="rep-titulo" class="rep-titulo"></h2>
+    <div class="rep-escenario"><div id="rep-marco" class="rep-marco"></div></div>
+    <p id="rep-nota" class="rep-nota" hidden></p>
+    <div class="rep-controles">
+      <button id="rep-pausa" type="button" class="btn-claro"></button>
+      <a id="rep-wa" class="btn-wa" href="#" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 21.5V18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+        <span data-i18n="pedir">Pedir una invitación así por WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="invitaciones.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
