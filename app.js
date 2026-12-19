@@ -18,7 +18,7 @@
   /* ---------- Textos de la interfaz ---------- */
   var TEXTOS = {
     es: {
-      marca: "Invitaciones Digitales Perú",
+      marca: "Invitaciones Digitales",
       frase: "Invitaciones digitales personalizadas para celebrar tus momentos especiales",
       whatsapp: "Consultar por WhatsApp",
       saltar: "Ir al catálogo",
@@ -49,7 +49,7 @@
       videoDe: function (t) { return "Video de la invitación " + t; }
     },
     en: {
-      marca: "Digital Invitations Peru",
+      marca: "Digital Invitations",
       frase: "Personalized digital invitations for your special moments",
       whatsapp: "Contact on WhatsApp",
       saltar: "Skip to catalog",
@@ -74,7 +74,7 @@
       videoDrive: "Google Drive links don't play well here. Upload the video to YouTube and use that link.",
       numeroPendiente: "The WhatsApp number still needs to be set in the config.js file.",
       edad: function (e) { return /^\d+$/.test(String(e)) ? e + " years old" : String(e); },
-      pie: function (anio) { return "© " + anio + " Digital Invitations Peru"; },
+      pie: function (anio) { return "© " + anio + " Digital Invitations"; },
       waGeneral: "Hello, I’d like to ask about a digital invitation",
       waInvitacion: function (t) { return "Hello, I’d like to ask about the digital invitation “" + t + "”"; },
       videoDe: function (t) { return "Video of the invitation " + t; }
