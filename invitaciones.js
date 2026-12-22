@@ -126,7 +126,7 @@ What's included?
     edad: "",
     palabras: ["dragon ball", "dragón ball", "goku", "gokú", "saiyajin", "saiyan", "anime", "3d"],
     miniatura: "mini-dragonball.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/-jPomhFE6-0?feature=share",
     formato: "vertical"
   },
   {
