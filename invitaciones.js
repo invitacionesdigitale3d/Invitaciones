@@ -160,7 +160,7 @@ What's included?
     edad: "",
     palabras: ["kpop", "k-pop", "guerreras", "warriors", "música", "music", "cantantes", "niña", "girl", "3d"],
     miniatura: "mini-kpop.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/qm8WWuo2JbE?feature=share",
     formato: "vertical"
   },
   {
