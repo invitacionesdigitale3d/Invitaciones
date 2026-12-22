@@ -1,6 +1,5 @@
-
 /* ============================================================
-   LISTA DE INVITACIONES — Invitaciones Digitales Perú
+   LISTA DE INVITACIONES — Invitaciones Digitales
    Aquí agregas, cambias o quitas invitaciones. No toques app.js.
    ============================================================
 
@@ -9,138 +8,244 @@
    (antes del "];") y cambia sus datos.
 
    CAMPOS
-   id          Nombre corto único, sin espacios ni tildes. Ej: "unicornio-5"
+   id          Nombre corto único, sin espacios ni tildes.
    titulo      { es: "...", en: "..." }
-   descripcion { es: "...", en: "..." }
+   descripcion { es: `...`, en: `...` }  (entre acentos graves ` `,
+               así se respetan los saltos de línea y los emojis)
    categorias  Una o más de: "infantil", "adultos", "babyshower",
                "bautizos", "bodas", "aniversarios", "otras"
-   tematica    Tema o personaje. Texto simple ("Unicornios") o
-               { es: "Unicornios", en: "Unicorns" }
+   tematica    Tema o personaje. { es: "...", en: "..." }
    edad        Número (5) o texto ("50+"). Pon "" si no corresponde.
-   palabras    Lista de palabras clave para el buscador, en español
-               y/o inglés. Ej: ["unicornio", "arcoíris", "unicorn"]
+   palabras    Palabras clave para el buscador, en español y/o inglés.
    miniatura   Nombre de la imagen subida junto a estos archivos
-               (ej: "mini-unicornio.jpg") o un enlace https://...
+               (ej: "mini-cars.jpg") o un enlace https://...
                Si es un video de YouTube y lo dejas "", se usa la
                miniatura de YouTube automáticamente.
    video       Enlace de YouTube (recomendado), Vimeo o un .mp4.
-               NO uses enlaces de Google Drive: no se reproducen bien.
-   formato     "vertical" (9:16, lo más común en Canva),
-               "horizontal" (16:9) o "cuadrado" (1:1).
-
-   Los bloques con  ejemplo: true  son ficticios y muestran la
-   etiqueta "Ejemplo". Bórralos cuando agregues los tuyos.
+               NO uses enlaces de Google Drive. Déjalo "" si aún
+               no tienes el video.
+   formato     "vertical" (9:16), "horizontal" (16:9) o "cuadrado".
 */
 const INVITACIONES = [
   {
-    id: "ejemplo-unicornio",
-    ejemplo: true,
-    titulo: { es: "Unicornios mágicos", en: "Magical unicorns" },
+    id: "marvel-vengadores",
+    titulo: {
+      es: "Video Invitación Digital 3D - Marvel Vengadores (Iron Man y Hulk)",
+      en: "3D Digital Video Invitation - Marvel Avengers (Iron Man and Hulk)"
+    },
     descripcion: {
-      es: "Invitación de ejemplo para un cumpleaños infantil. Aquí se mostrará tu video.",
-      en: "Sample invitation for a kids' birthday. Your video will appear here."
+      es: `¡Reúne a todos los superhéroes para una misión épica con esta increíble video invitación digital en 3D de Marvel: Iron Man, Hulk y Los Vengadores! 🛡️⚡ Ideal para los pequeños fans de la acción y las aventuras heroicas.
+¿Qué incluye?
+✅ Animación en 3D personalizada con Iron Man, Hulk y Los Vengadores.
+✅ Nombre y edad del cumpleañero.
+✅ Fecha, hora y dirección exacta del evento.
+✅ Música épica de superhéroes y efectos especiales de acción.
+✅ Video en alta calidad listo para enviar fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y pedir la tuya hoy mismo!`,
+      en: `Gather all the superheroes for an epic mission with this amazing 3D digital video invitation of Marvel: Iron Man, Hulk and The Avengers! 🛡️⚡ Ideal for little fans of action and heroic adventures.
+What's included?
+✅ Custom 3D animation with Iron Man, Hulk and The Avengers.
+✅ Birthday boy's name and age.
+✅ Exact date, time and address of the event.
+✅ Epic superhero music and action special effects.
+✅ High-quality video, ready to send easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and order yours today!`
     },
     categorias: ["infantil"],
-    tematica: { es: "Unicornios", en: "Unicorns" },
-    edad: 5,
-    palabras: ["unicornio", "arcoíris", "princesa", "rosado", "unicorn", "rainbow", "girl", "niña"],
-    miniatura: "",
+    tematica: { es: "Marvel, Vengadores", en: "Marvel, Avengers" },
+    edad: "",
+    palabras: ["marvel", "vengadores", "avengers", "iron man", "hulk", "superheroes", "superhéroes", "3d", "niño", "boy"],
+    miniatura: "mini-marvel.jpg",
     video: "",
     formato: "vertical"
   },
   {
-    id: "ejemplo-superheroe",
-    ejemplo: true,
-    titulo: { es: "Superhéroe valiente", en: "Brave superhero" },
+    id: "rayo-mcqueen-cars",
+    titulo: {
+      es: "Video Invitación Digital 3D - Rayo McQueen (Cars)",
+      en: "3D Digital Video Invitation - Lightning McQueen (Cars)"
+    },
     descripcion: {
-      es: "Invitación de ejemplo con temática de superhéroes. Aquí se mostrará tu video.",
-      en: "Sample invitation with a superhero theme. Your video will appear here."
+      es: `¡Enciende los motores y prepárate para una fiesta a toda velocidad con esta increíble video invitación digital en 3D del Rayo McQueen! 🏎️🏁 Perfecta para los pequeños fans de Cars y las carreras.
+¿Qué incluye?
+✅ Animación en 3D personalizada con el Rayo McQueen y efectos de pista.
+✅ Nombre y edad del cumpleañero.
+✅ Fecha, hora y dirección exacta de la fiesta.
+✅ Música divertida y sonidos de motores de carrera.
+✅ Video en alta calidad listo para enviar fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y pedir la tuya hoy mismo!`,
+      en: `Start your engines and get ready for a full-speed party with this amazing 3D digital video invitation of Lightning McQueen! 🏎️🏁 Perfect for little fans of Cars and racing.
+What's included?
+✅ Custom 3D animation with Lightning McQueen and track effects.
+✅ Birthday boy's name and age.
+✅ Exact date, time and address of the party.
+✅ Fun music and race engine sounds.
+✅ High-quality video, ready to send easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and order yours today!`
     },
     categorias: ["infantil"],
-    tematica: { es: "Superhéroes", en: "Superheroes" },
-    edad: 7,
-    palabras: ["héroe", "capa", "acción", "niño", "hero", "cape", "action", "boy"],
-    miniatura: "",
-    video: "",
-    formato: "vertical"
-  },
-  {
-    id: "ejemplo-treinta",
-    ejemplo: true,
-    titulo: { es: "Fiesta de 30 años", en: "30th birthday party" },
-    descripcion: {
-      es: "Invitación de ejemplo para un cumpleaños de adulto. Aquí se mostrará tu video.",
-      en: "Sample invitation for an adult birthday. Your video will appear here."
-    },
-    categorias: ["adultos"],
-    tematica: { es: "Dorado y negro", en: "Gold and black" },
-    edad: 30,
-    palabras: ["elegante", "fiesta", "dorado", "adulto", "elegant", "party", "gold"],
-    miniatura: "",
-    video: "",
-    formato: "vertical"
-  },
-  {
-    id: "ejemplo-babyshower",
-    ejemplo: true,
-    titulo: { es: "Osito en las nubes", en: "Little bear on the clouds" },
-    descripcion: {
-      es: "Invitación de ejemplo para un baby shower. Aquí se mostrará tu video.",
-      en: "Sample invitation for a baby shower. Your video will appear here."
-    },
-    categorias: ["babyshower"],
-    tematica: { es: "Osito", en: "Teddy bear" },
+    tematica: { es: "Cars, Rayo McQueen", en: "Cars, Lightning McQueen" },
     edad: "",
-    palabras: ["bebé", "oso", "nubes", "celeste", "baby", "bear", "clouds", "boy"],
-    miniatura: "",
+    palabras: ["cars", "rayo mcqueen", "lightning mcqueen", "carros", "autos", "carreras", "racing", "3d", "niño", "boy"],
+    miniatura: "mini-cars.jpg",
     video: "",
     formato: "vertical"
   },
   {
-    id: "ejemplo-bautizo",
-    ejemplo: true,
-    titulo: { es: "Ángeles y nubes", en: "Angels and clouds" },
-    descripcion: {
-      es: "Invitación de ejemplo para un bautizo. Aquí se mostrará tu video.",
-      en: "Sample invitation for a baptism. Your video will appear here."
+    id: "dragon-ball-goku",
+    titulo: {
+      es: "Invitación Dragón Ball Gokú",
+      en: "Dragon Ball Goku Invitation"
     },
-    categorias: ["bautizos"],
-    tematica: { es: "Ángeles", en: "Angels" },
+    descripcion: {
+      es: `¡Eleva tu ki al máximo y celebra una fiesta épica con esta increíble video invitación digital en 3D de Goku Saiyajin! 🔥🐉 Perfecta para los verdaderos fans de Dragon Ball.
+¿Qué incluye?
+✅ Animación en 3D con efectos de poder y Goku Saiyajin.
+✅ Nombre y edad del cumpleañero(a).
+✅ Fecha, hora y dirección exacta de la fiesta.
+✅ Música épica y efectos de sonido originales.
+✅ Video en alta calidad listo para enviar fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y pedir la tuya hoy mismo!`,
+      en: `Raise your ki to the max and celebrate an epic party with this amazing 3D digital video invitation of Saiyan Goku! 🔥🐉 Perfect for true Dragon Ball fans.
+What's included?
+✅ 3D animation with power effects and Saiyan Goku.
+✅ Birthday boy's/girl's name and age.
+✅ Exact date, time and address of the party.
+✅ Epic music and original sound effects.
+✅ High-quality video, ready to send easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and order yours today!`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Dragon Ball, Goku", en: "Dragon Ball, Goku" },
     edad: "",
-    palabras: ["bautismo", "ángel", "cielo", "blanco", "baptism", "christening", "angel", "heaven"],
-    miniatura: "",
+    palabras: ["dragon ball", "dragón ball", "goku", "gokú", "saiyajin", "saiyan", "anime", "3d"],
+    miniatura: "mini-dragonball.jpg",
     video: "",
     formato: "vertical"
   },
   {
-    id: "ejemplo-boda-plata",
-    ejemplo: true,
-    titulo: { es: "Bodas de plata", en: "Silver wedding anniversary" },
-    descripcion: {
-      es: "Invitación de ejemplo que pertenece a dos categorías: bodas y aniversarios.",
-      en: "Sample invitation that belongs to two categories: weddings and anniversaries."
+    id: "guerreras-kpop",
+    titulo: {
+      es: "Invitación Guerreras K-POP",
+      en: "K-POP Warriors Invitation"
     },
-    categorias: ["bodas", "aniversarios"],
-    tematica: { es: "Plateado elegante", en: "Elegant silver" },
-    edad: "25",
-    palabras: ["boda", "plata", "25 años", "matrimonio", "wedding", "silver", "marriage", "anniversary"],
-    miniatura: "",
+    descripcion: {
+      es: `¡Brilla en el escenario y celebra un cumpleaños lleno de acción, ritmo y estilo con esta increíble video invitación digital en 3D de las Guerreras K-Pop! 🎤⚡ Ideal para las verdaderas fans de la música y la aventura.
+¿Qué incluye?
+✅ Animación en 3D personalizada con las Guerreras K-Pop.
+✅ Nombre y edad de la cumpleañera.
+✅ Fecha, hora y dirección exacta del evento.
+✅ Música de fondo llena de energía y efectos especiales.
+✅ Video en alta calidad listo para compartir fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y pedir la tuya hoy mismo!`,
+      en: `Shine on stage and celebrate a birthday full of action, rhythm and style with this amazing 3D digital video invitation of the K-Pop Warriors! 🎤⚡ Ideal for true fans of music and adventure.
+What's included?
+✅ Custom 3D animation with the K-Pop Warriors.
+✅ Birthday girl's name and age.
+✅ Exact date, time and address of the event.
+✅ Energetic background music and special effects.
+✅ High-quality video, ready to share easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and order yours today!`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Guerreras K-Pop", en: "K-Pop Warriors" },
+    edad: "",
+    palabras: ["kpop", "k-pop", "guerreras", "warriors", "música", "music", "cantantes", "niña", "girl", "3d"],
+    miniatura: "mini-kpop.jpg",
     video: "",
     formato: "vertical"
   },
   {
-    id: "ejemplo-graduacion",
-    ejemplo: true,
-    titulo: { es: "Fiesta de graduación", en: "Graduation party" },
+    id: "saja-boys",
+    titulo: {
+      es: "Video Invitación Digital 3D - Saja Boys",
+      en: "3D Digital Video Invitation - Saja Boys"
+    },
     descripcion: {
-      es: "Invitación de ejemplo para otra celebración. Aquí se mostrará tu video.",
-      en: "Sample invitation for another celebration. Your video will appear here."
+      es: `¡Sorprende a todos los fans del K-Pop con esta increíble video invitación digital en 3D temática Saja Boys! 🎤✨ Ideal para cumpleaños llenos de música, ritmo y estilo.
+¿Qué incluye?
+✅ Animación en 3D personalizada con los personajes de Saja Boys.
+✅ Nombre y edad del cumpleañero(a).
+✅ Fecha, hora y dirección exacta del evento.
+✅ Música de fondo temática de alta calidad.
+✅ Formato de video listo para enviar fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y hacer tu pedido hoy mismo!`,
+      en: `Surprise all the K-Pop fans with this amazing 3D digital video invitation with a Saja Boys theme! 🎤✨ Ideal for birthdays full of music, rhythm and style.
+What's included?
+✅ Custom 3D animation with the Saja Boys characters.
+✅ Birthday boy's/girl's name and age.
+✅ Exact date, time and address of the event.
+✅ High-quality themed background music.
+✅ Video format ready to send easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and place your order today!`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Saja Boys, K-Pop", en: "Saja Boys, K-Pop" },
+    edad: "",
+    palabras: ["saja boys", "sajaboys", "kpop", "k-pop", "música", "music", "3d"],
+    miniatura: "mini-sajaboys.jpg",
+    video: "",
+    formato: "vertical"
+  },
+  {
+    id: "spidey-amigos",
+    titulo: {
+      es: "Video Invitación Digital 3D - Spidey y sus Amigos",
+      en: "3D Digital Video Invitation - Spidey and His Amazing Friends"
+    },
+    descripcion: {
+      es: `¡Lanza telarañas de diversión y celebra una fiesta llena de aventuras con esta increíble video invitación digital en 3D de Spidey y sus sorprendentes amigos! 🕷️🕸️ Ideal para los más pequeños fans del equipo arácnido.
+¿Qué incluye?
+✅ Animación en 3D personalizada con Spidey, Spin y Ghost-Spider.
+✅ Nombre y edad del cumpleañero(a).
+✅ Fecha, hora y dirección exacta del evento.
+✅ Música alegre y efectos de sonido divertidos de la serie.
+✅ Video en alta calidad listo para enviar fácil por WhatsApp.
+✅ Entrega rápida.
+📲 ¡Escríbenos aquí para ver la muestra en video y pedir la tuya hoy mismo!`,
+      en: `Shoot webs of fun and celebrate an adventure-filled party with this amazing 3D digital video invitation of Spidey and his amazing friends! 🕷️🕸️ Ideal for the youngest fans of the spider team.
+What's included?
+✅ Custom 3D animation with Spidey, Spin and Ghost-Spider.
+✅ Birthday boy's/girl's name and age.
+✅ Exact date, time and address of the event.
+✅ Cheerful music and fun sound effects from the series.
+✅ High-quality video, ready to send easily by WhatsApp.
+✅ Fast delivery.
+📲 Write to us here to see the video sample and order yours today!`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Spidey y sus amigos", en: "Spidey and his friends" },
+    edad: "",
+    palabras: ["spidey", "spiderman", "spider-man", "araña", "spin", "ghost-spider", "telaraña", "3d"],
+    miniatura: "mini-spidey.jpg",
+    video: "",
+    formato: "vertical"
+  },
+  {
+    id: "diseno-personalizado",
+    titulo: {
+      es: "✨ Diseño Personalizado Nuevo (Temática a pedido)",
+      en: "✨ New Custom Design (Theme on request)"
+    },
+    descripcion: {
+      es: `¿No encuentras tu temática en el catálogo? Creamos tu video invitación 3D desde cero con los personajes y canción que elijas.`,
+      en: `Can't find your theme in the catalog? We create your 3D video invitation from scratch with the characters and song you choose.`
     },
     categorias: ["otras"],
-    tematica: { es: "Graduación", en: "Graduation" },
+    tematica: { es: "A pedido, 100% personalizado", en: "On request, 100% custom" },
     edad: "",
-    palabras: ["graduado", "birrete", "promoción", "colegio", "universidad", "graduate", "cap", "school", "university"],
-    miniatura: "",
+    palabras: ["personalizado", "a pedido", "custom", "temática", "tema", "theme", "3d", "diseño", "design", "cualquier"],
+    miniatura: "mini-personalizado.jpg",
     video: "",
     formato: "vertical"
   }
