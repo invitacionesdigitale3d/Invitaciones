@@ -58,7 +58,7 @@ What's included?
     edad: "",
     palabras: ["marvel", "vengadores", "avengers", "iron man", "hulk", "superheroes", "superhéroes", "3d", "niño", "boy"],
     miniatura: "mini-marvel.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/k15qnl9qN64?si=lI70NcuAMTcOVo2Y",
     formato: "vertical"
   },
   {
@@ -92,7 +92,7 @@ What's included?
     edad: "",
     palabras: ["cars", "rayo mcqueen", "lightning mcqueen", "carros", "autos", "carreras", "racing", "3d", "niño", "boy"],
     miniatura: "mini-cars.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/N2ZB01P7MDI?si=aJZcGvcxEmW5AhH-",
     formato: "vertical"
   },
   {
@@ -160,7 +160,7 @@ What's included?
     edad: "",
     palabras: ["kpop", "k-pop", "guerreras", "warriors", "música", "music", "cantantes", "niña", "girl", "3d"],
     miniatura: "mini-kpop.jpg",
-    video: "https://youtube.com/shorts/qm8WWuo2JbE?feature=share",
+    video: "https://youtube.com/shorts/Nbui5ndU1D0?si=qY6cOZMgGphS3APi",
     formato: "vertical"
   },
   {
@@ -194,7 +194,7 @@ What's included?
     edad: "",
     palabras: ["saja boys", "sajaboys", "kpop", "k-pop", "música", "music", "3d"],
     miniatura: "mini-sajaboys.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/ZOdb8_CJq5c?si=HjEEpqMCEKLaVCp9",
     formato: "vertical"
   },
   {
@@ -228,7 +228,7 @@ What's included?
     edad: "",
     palabras: ["spidey", "spiderman", "spider-man", "araña", "spin", "ghost-spider", "telaraña", "3d"],
     miniatura: "mini-spidey.jpg",
-    video: "",
+    video: "https://youtube.com/shorts/-RYkuabwGCQ?si=CikOOHAZbngGgD_R",
     formato: "vertical"
   },
   {
