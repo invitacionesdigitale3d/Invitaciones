@@ -26,7 +26,46 @@
                no tienes el video.
    formato     "vertical" (9:16), "horizontal" (16:9) o "cuadrado".
 */
-const INVITACIONES = [
+const INVITACIONES = [  {
+    id: "michael-jackson",
+    titulo: {
+      es: "Video Invitación Michael Jackson 🕺✨ (Personalizada)",
+      en: "Michael Jackson Video Invitation 🕺✨ (Custom)"
+    },
+    descripcion: {
+      es: `Sorprende a tus invitados con una invitación única al ritmo del Rey del Pop! 🎶✨ Ideal para enviar fácil por WhatsApp, Instagram y Facebook.
+🎬 ¿QUÉ INCLUYE TU VIDEO INVITACIÓN?
+✅ Diseño animado en alta calidad (Full HD).
+✅ Foto del cumpleañero(a) integrada en el diseño.
+✅ Personalización con nombre, edad, fecha, hora y dirección.
+✅ Música original de Michael Jackson sincronizada.
+✅ Entrega rápida el mismo día en formato listo para compartir.
+📲 ¿CÓMO HACER TU PEDIDO?
+1️⃣ Toca el botón verde "Pedir una invitación así por WhatsApp".
+2️⃣ Envíanos la foto y los datos de tu fiesta.
+3️⃣ Reserva con el 50% (Yape o Plin) y recibe tu video hoy mismo.
+⚡ ¡Escríbenos ahora y separa tu diseño!`,
+      en: `Surprise your guests with a one-of-a-kind invitation set to the rhythm of the King of Pop! 🎶✨ Easy to send by WhatsApp, Instagram and Facebook.
+🎬 WHAT'S INCLUDED IN YOUR VIDEO INVITATION?
+✅ High-quality animated design (Full HD).
+✅ Birthday boy's/girl's photo integrated into the design.
+✅ Personalized with name, age, date, time and address.
+✅ Original Michael Jackson music, synchronized.
+✅ Fast same-day delivery in a ready-to-share format.
+📲 HOW TO PLACE YOUR ORDER?
+1️⃣ Tap the green button "Ask for an invitation like this on WhatsApp".
+2️⃣ Send us the photo and your party details.
+3️⃣ Reserve with 50% (Yape or Plin) and get your video today.
+⚡ Write to us now and reserve your design!`
+    },
+    categorias: ["infantil", "adultos"],
+    tematica: { es: "Michael Jackson, Rey del Pop", en: "Michael Jackson, King of Pop" },
+    edad: "",
+    palabras: ["michael jackson", "mj", "rey del pop", "king of pop", "música", "music", "baile", "dance", "pop"],
+    miniatura: "",
+    video: "https://youtube.com/shorts/6sau5xSIjcM?si=9aegolKydszyNagv",
+    formato: "vertical"
+  },
   {
     id: "marvel-vengadores",
     titulo: {
