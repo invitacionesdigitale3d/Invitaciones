@@ -1,4 +1,4 @@
-/* Invitaciones Digitales Perú — lógica de la página.
+/* Invitaciones Digitales — lógica de la página.
    Para agregar invitaciones edita invitaciones.js.
    Para cambiar el número de WhatsApp edita config.js. */
 (function () {
@@ -43,7 +43,7 @@
       videoDrive: "Los enlaces de Google Drive no se reproducen bien aquí. Sube el video a YouTube y usa ese enlace.",
       numeroPendiente: "Falta configurar el número de WhatsApp en el archivo config.js.",
       edad: function (e) { return /^\d+$/.test(String(e)) ? e + " años" : String(e); },
-      pie: function (anio) { return "© " + anio + " Invitaciones Digitales Perú"; },
+      pie: function (anio) { return "© " + anio + " Invitaciones Digitales"; },
       waGeneral: "Hola, quisiera consultar por una invitación digital",
       waInvitacion: function (t) { return "Hola, quisiera consultar por la invitación digital «" + t + "»"; },
       videoDe: function (t) { return "Video de la invitación " + t; }
@@ -111,6 +111,10 @@
     return null;
   }
   function tiene(v) { return v !== undefined && v !== null && String(v).trim() !== ""; }
+  function textoPrecio(inv) {
+    if (!tiene(inv.precio)) return "";
+    return typeof inv.precio === "number" ? "S/ " + inv.precio.toFixed(2) : String(inv.precio).trim();
+  }
 
   /* ---------- Texto de búsqueda de cada invitación ---------- */
   LISTA.forEach(function (inv) {
@@ -315,6 +319,14 @@
       cuerpo.appendChild(meta);
     }
 
+    var precio = textoPrecio(inv);
+    if (precio) {
+      var pr = document.createElement("p");
+      pr.className = "precio";
+      pr.textContent = precio;
+      cuerpo.appendChild(pr);
+    }
+
     var d = tr(inv.descripcion);
     if (d) {
       var desc = document.createElement("p");
@@ -485,6 +497,15 @@
       if (vacio) vacio.textContent = t(rep.mensajeClave);
     }
     if (rep.iframe) rep.iframe.title = t("videoDe", tr(rep.inv.titulo));
+    var info = $("rep-info");
+    if (info) {
+      var precioRep = textoPrecio(rep.inv);
+      var descRep = tr(rep.inv.descripcion);
+      $("rep-precio").textContent = precioRep;
+      $("rep-precio").hidden = !precioRep;
+      $("rep-desc").textContent = descRep;
+      info.hidden = !(precioRep || descRep);
+    }
     prepararWA($("rep-wa"), t("waInvitacion", tr(rep.inv.titulo)));
     refrescarBotonPausa();
   }
