@@ -27,6 +27,40 @@
    formato     "vertical" (9:16), "horizontal" (16:9) o "cuadrado".
 */
 const INVITACIONES = [  {
+     {
+    id: "sonic-mario",
+    titulo: {
+      es: "Invitación Digital 3D Sonic y Mario Bros - Video Animado ⚡🍄",
+      en: "3D Digital Invitation Sonic and Mario Bros - Animated Video ⚡🍄"
+    },
+    descripcion: {
+      es: `⚡ ¡ENTREGA AL MOMENTO! ⚡
+¡La dupla más épica de los videojuegos llega al cumple de tu peque! 🔵⚡🍄🔴 Sorprende a todos tus invitados con esta increíble video-invitación digital en 3D de Sonic y Mario Bros, lista el mismo día.
+✨ ¿Qué incluye tu video-invitación?
+✅ Personalización completa: Nombre del cumpleañero(a), edad, fecha, hora y dirección del evento.
+✅ Animación en alta calidad (Full HD) con música original y efectos de sonido súper dinámicos de ambos personajes.
+✅ Formato ideal para enviar por WhatsApp de manera ilimitada a todos tus invitados.
+⏱️ Tiempo de entrega: ¡Al momento! (Una vez enviados los datos y confirmado el adelanto).
+💳 Formas de pago: Yape o Plin (50% de adelanto para iniciar y 50% al entregar el video final).
+📲 ¿Listo para pedirla? Toca el botón verde "Pedir una invitación así por WhatsApp" y envíanos el nombre y la edad de tu peque para entregártela hoy mismo. 🎂🎉`,
+      en: `⚡ INSTANT DELIVERY! ⚡
+The most epic duo in video games comes to your little one's birthday! 🔵⚡🍄🔴 Surprise all your guests with this amazing 3D digital video invitation of Sonic and Mario Bros, ready the same day.
+✨ What's included in your video invitation?
+✅ Full personalization: birthday boy's/girl's name, age, date, time and address of the event.
+✅ High-quality animation (Full HD) with original music and super dynamic sound effects from both characters.
+✅ Ideal format to send by WhatsApp, unlimited, to all your guests.
+⏱️ Delivery time: Instant! (Once the details are sent and the deposit is confirmed).
+💳 Payment methods: Yape or Plin (50% deposit to start and 50% upon delivery of the final video).
+📲 Ready to order? Tap the green button "Ask for an invitation like this on WhatsApp" and send us your little one's name and age so we can deliver it today. 🎂🎉`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Sonic y Mario Bros, videojuegos", en: "Sonic and Mario Bros, video games" },
+    edad: "",
+    palabras: ["sonic", "mario", "mario bros", "videojuegos", "video games", "gamer", "nintendo", "sega", "3d", "niño", "boy"],
+    miniatura: "",
+    video: "https://youtube.com/shorts/N13eSSdfCqI?feature=share",
+    formato: "vertical"
+  },
     id: "michael-jackson",
     titulo: {
       es: "Video Invitación Michael Jackson 🕺✨ (Personalizada)",
