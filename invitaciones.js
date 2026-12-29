@@ -26,8 +26,8 @@
                no tienes el video.
    formato     "vertical" (9:16), "horizontal" (16:9) o "cuadrado".
 */
-const INVITACIONES = [  {
-     {
+const INVITACIONES = [
+  {
     id: "sonic-mario",
     titulo: {
       es: "Invitación Digital 3D Sonic y Mario Bros - Video Animado ⚡🍄",
@@ -61,6 +61,7 @@ The most epic duo in video games comes to your little one's birthday! 🔵⚡�
     video: "https://youtube.com/shorts/N13eSSdfCqI?feature=share",
     formato: "vertical"
   },
+  {
     id: "michael-jackson",
     titulo: {
       es: "Video Invitación Michael Jackson 🕺✨ (Personalizada)",
