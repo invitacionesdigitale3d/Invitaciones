@@ -28,6 +28,44 @@
 */
 const INVITACIONES = [
   {
+       {
+    id: "mario-bros",
+    titulo: {
+      es: "Video Invitación Digital 3D - Super Mario Bros",
+      en: "3D Digital Video Invitation - Super Mario Bros"
+    },
+    descripcion: {
+      es: `¡Inicia la mejor aventura de cumpleaños al estilo Super Mario Bros! 🍄🎮 Sorprende a todos tus invitados con una invitación animada y llena de acción, lista para enviar por WhatsApp.
+🎬 ¿QUÉ INCLUYE TU VIDEO INVITACIÓN?
+✅ Animación en alta calidad (Full HD) con los personajes favoritos.
+✅ Personalización completa: nombre, edad, fecha, hora y dirección.
+✅ Música y efectos de sonido originales del videojuego.
+✅ Entrega rápida el mismo día en formato listo para compartir.
+📲 ¿CÓMO HACER TU PEDIDO?
+1️⃣ Toca el botón verde "Pedir una invitación así por WhatsApp".
+2️⃣ Envíanos el nombre, edad y los datos de tu fiesta.
+3️⃣ Reserva con el 50% (vía Yape, Plin o Pago SIP) y recibe tu video hoy mismo.
+⚡ ¡Escríbenos ahora y separa tu invitación!`,
+      en: `Start the best birthday adventure Super Mario Bros style! 🍄🎮 Surprise all your guests with an animated, action-packed invitation, ready to send by WhatsApp.
+🎬 WHAT'S INCLUDED IN YOUR VIDEO INVITATION?
+✅ High-quality animation (Full HD) with the favorite characters.
+✅ Full personalization: name, age, date, time and address.
+✅ Original music and sound effects from the video game.
+✅ Fast same-day delivery in a ready-to-share format.
+📲 HOW TO PLACE YOUR ORDER?
+1️⃣ Tap the green button "Ask for an invitation like this on WhatsApp".
+2️⃣ Send us the name, age and your party details.
+3️⃣ Reserve with 50% (via Yape, Plin or Pago SIP) and get your video today.
+⚡ Write to us now and reserve your invitation!`
+    },
+    categorias: ["infantil"],
+    tematica: { es: "Super Mario Bros, videojuegos", en: "Super Mario Bros, video games" },
+    edad: "",
+    palabras: ["mario", "mario bros", "super mario", "videojuegos", "video games", "gamer", "nintendo", "3d", "niño", "boy"],
+    miniatura: "",
+    video: "https://youtube.com/shorts/FAgIXVg4Au4?si=SqPioCE3_sjRGDea",
+    formato: "vertical"
+  },
     id: "sonic-mario",
     titulo: {
       es: "Invitación Digital 3D Sonic y Mario Bros - Video Animado ⚡🍄",
