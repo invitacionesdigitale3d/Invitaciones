@@ -28,7 +28,6 @@
 */
 const INVITACIONES = [
   {
-       {
     id: "mario-bros",
     titulo: {
       es: "Video Invitación Digital 3D - Super Mario Bros",
@@ -66,6 +65,7 @@ const INVITACIONES = [
     video: "https://youtube.com/shorts/FAgIXVg4Au4?si=SqPioCE3_sjRGDea",
     formato: "vertical"
   },
+  {
     id: "sonic-mario",
     titulo: {
       es: "Invitación Digital 3D Sonic y Mario Bros - Video Animado ⚡🍄",
